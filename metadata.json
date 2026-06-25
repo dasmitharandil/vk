@@ -1,0 +1,8 @@
+{
+  "name": "Brand Visibility Dashboard",
+  "description": "A comprehensive brand visibility dashboard featuring side navigation, dynamic gauges for visibility scores, and area charts for mention volumes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
